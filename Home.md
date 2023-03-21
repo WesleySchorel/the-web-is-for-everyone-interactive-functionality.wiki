@@ -35,4 +35,12 @@ Voor het formulier waarbij je een website url kan toevoegen tussen de lijst van 
 
 
 ## ☑️ Definitions of done
+Deze opdracht is done als:
 
+ Je hebt interactieve functionaliteit ontworpen en gemaakt met Node, Express en EJS en een REST API en client-side JS, CSS en HTML
+ Jouw gebruikers kunnen iets achterlaten op jouw website (user generated content)
+ Je website is online gepubliceerd
+ Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je proces bijgehouden in de Wiki
+ Je hebt je werk getest in verschillende browsers en devices en de test gedocumenteerd in je wiki
+ Je hebt comments in je Node-code waarmee de server-side code is uitgelegd
+ Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Progressive Enhancement is en hoe je dit hebt toegepast
