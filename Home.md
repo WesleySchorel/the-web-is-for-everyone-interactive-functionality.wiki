@@ -1,12 +1,12 @@
 # the-web-is-for-everyone-interactive-functionality
 
 ## Inhoudsopgave:
-* 🔍 Analyseren
-* 🎨 Ontwerpen
-* 🔧 Bouwen
-* 🚀 Integreren
-* ✅ Testen
-* ☑️ Definitions of done
+* [🔍 Analyseren](https://github.com/WesleySchorel/the-web-is-for-everyone-interactive-functionality/wiki#-analyseren)
+* [🎨 Ontwerpen](https://github.com/WesleySchorel/the-web-is-for-everyone-interactive-functionality/wiki#-ontwerpen)
+* [🔧 Bouwen](https://github.com/WesleySchorel/the-web-is-for-everyone-interactive-functionality/wiki#-bouwen)
+* [🚀 Integreren](https://github.com/WesleySchorel/the-web-is-for-everyone-interactive-functionality/wiki#-integreren)
+* [✅ Testen](https://github.com/WesleySchorel/the-web-is-for-everyone-interactive-functionality/wiki#-testen)
+* [☑️ Definitions of done](https://github.com/WesleySchorel/the-web-is-for-everyone-interactive-functionality/wiki#%EF%B8%8F-definitions-of-done)
 
 ## 🔍 Analyseren
 Toen ik aan deze leertaak begon werd het duidelijk dat de focus van deze sprint ligt op Progressive Enhancement, toegankelijkheid en testresultaten gebruiken voor het verbeteren van een ontwerp.
@@ -236,6 +236,12 @@ Ik heb mijn website getest op deze browsers:
 * Samsung Internet
 
 De verschillen in de browsers op de computer waren niet erg groot. De opmaak van de formulieren zagen er vrijwel hetzelfde uit, maar voor de browsers op mobiel was het anders. Samsung Internet had een custom select styling. De website werkte wel.
+
+Ik heb de website ook getest met Lighthouse en handmatig getest en er kwam een 95 score uit. Ik kan dus nog een paar dingen veranderen voor optimale toegankelijkheid. Ik zou de contrast nog moeten aanpassen hiervoor.
+![image](https://user-images.githubusercontent.com/112857487/230177361-397f3a56-4130-4da6-a1ce-69abff81c939.png)
+![image](https://user-images.githubusercontent.com/112857487/230177747-eda4c179-5e7c-4f39-baf7-e05ce26fddde.png)
+
+
 
 ## ☑️ Definitions of done
 Deze opdracht is done als:
