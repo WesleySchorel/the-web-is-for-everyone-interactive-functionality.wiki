@@ -222,6 +222,10 @@ Ik merkte vooral dat de oudere aparaten er moeite mee kregen. Ik begon met het t
 
 Ik teste mijn website ook op de experimentele browser op de Kindle. Echter kreeg ik mijn website en de website van mede studenten niet aan de praat. 
 
+Hieronder een paar fotos van de aparaten die ik getest heb.
+![WhatsApp Image 2023-04-05 at 17 55 35 (2)](https://user-images.githubusercontent.com/112857487/230142937-806b51b9-c781-4064-acbd-0cd34372a161.jpeg)
+![WhatsApp Image 2023-04-05 at 17 55 35 (1)](https://user-images.githubusercontent.com/112857487/230142940-499bda27-fc41-413d-ae2a-9c69fc4fb02c.jpeg)
+
 Ik heb mijn website getest op deze browsers:
 * Microsoft Edge
 * Chrome
@@ -244,6 +248,6 @@ Deze opdracht is done als:
 
 [✔️] Je hebt je werk getest in verschillende browsers en devices en de test gedocumenteerd in je wiki
 
-[] Je hebt comments in je Node-code waarmee de server-side code is uitgelegd
+[✔️] Je hebt comments in je Node-code waarmee de server-side code is uitgelegd
 
 [] Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Progressive Enhancement is en hoe je dit hebt toegepast
