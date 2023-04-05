@@ -184,6 +184,7 @@ De link die cyclic genereerde was: [dull-red-frog-garb.cyclic.app/](https://dull
 Om er voor te zorgen dat de functionaliteit van mijn website voor iedereen toegankelijk is heb ik mijn website getest op verschillende browwsers en devices. 
 Ik heb mijn website getest op deze devices:
 * HP Laptop 16.1 Inch
+* Asus laptop 14 Inch
 * Macbook 15 Inch
 * Een Amazon Kindle
 * Een LG Nexus
