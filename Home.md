@@ -173,6 +173,8 @@ Hieronder vind je screenshots hoe mijn formulier eruit ziet met styling.
 ![image](https://user-images.githubusercontent.com/112857487/230127648-36904bca-1234-455b-b092-1915440e8748.png)
 
 
+Ik heb geprobeert serverside Javascript toe tevoegen om de user expierience te verbeteren, maar dit was nog niet helemaal gelukt. Na een artikel hierover gelezen te hebben is het gelukt. 
+
 Ik heb serverside JavaScript en CSS gebruikt om de User Experience te verbeteren. 
 Voegt een rode rand toe en geeft een tekst met feedback voor de gebruiker.
 ```js
