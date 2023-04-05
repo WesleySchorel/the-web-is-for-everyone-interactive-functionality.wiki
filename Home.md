@@ -81,29 +81,122 @@ Om goed de Progressive Enchancement toe te passen heb ik besloten om opnieuw te 
       </form>
 ```
 
-Hieronder zie je een screenshot van hoe mijn website er nu uitziet zonder styling.
+Hieronder zie je een screenshot van hoe mijn website er nu uitziet zonder styling, de core functionality van mijn website in HTML.
 
 ![image](https://user-images.githubusercontent.com/112857487/228498901-b99aa7ac-62e4-416c-aa8d-ca193a75ce23.png)
 
+Daarna heb ik CSS toegevoegd voor feedback voor de gebruiker en om de huisstijl toe te passen. Ik heb hiervoor gekeken naar de schetsen en designs die ik had gemaakt en deze werkend gemaakt met CSS.
+
+```css
+form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 1rem;
+}
+
+form h2 {
+  color: #000;
+  font-weight: 600;
+  font-size: 2rem;
+  display: flex;
+  flex-direction: column;
+  margin: 0.3rem;
+}
+
+form label {
+  color: #000;
+  font-weight: 600;
+  font-size: 1rem;
+  display: flex;
+  flex-direction: column;
+  margin: 0.5rem;
+}
+
+form input {
+  background-color: lightgray;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+input textarea {
+  width: 100%;
+  resize: none;
+}
+
+select {
+  background-color: lightgray;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+details {
+  width: 300px;
+  background: #f2f2f2;
+  padding: 10px;
+  font-family: sans-serif;
+}
+details summary {
+  font-weight: bold;
+}
+details summary::-webkit-details-marker {
+  display: none;
+}
+details p {
+  margin: 0;
+  padding-left: 10px;
+}
+```
+
+Hieronder vind je screenshots hoe mijn formulier eruit ziet met styling.
+
+![image](https://user-images.githubusercontent.com/112857487/230127648-36904bca-1234-455b-b092-1915440e8748.png)
+
 
 ## 🚀 Integreren
+In de intergratie fase heb ik de Toolgankelijk Tool the-web-is-for-everyone-interactive-functionality (de website) voor Vervoerregio Amsterdam naar Github gepusht. Via cyclic.sh heb ik deze repo geselecteerd om zo mijn website via cyclic.sh online te zetten.
 
+Ik liep hier wel tegen een probleem aan dat cyclic.sh maar 3 projecten ondersteund voor gratis hosting. Door de vorige 3 websites ben ik door mijn limiet heen en moest ik een andere optie hebben. Voor nu heb ik nog geen alternatief en heb ik de hosting van server side rendering overgezet naar dit project.
+
+De link die cyclic genereerde was: [dull-red-frog-garb.cyclic.app/](https://dull-red-frog-garb.cyclic.app/)
 
 ## ✅ Testen
+Om er voor te zorgen dat de functionaliteit van mijn website voor iedereen toegankelijk is heb ik mijn website getest op verschillende browwsers en devices. 
+Ik heb mijn website getest op deze devices:
+* HP Laptop 16.1 Inch
+* Macbook 15 Inch
+* Een Amazon Kindle
+* Een LG Nexus
+* Een Ipad 1
+* Samsung Tablet Tab A
 
+Bij sommige aparaten merkte je weinig verschil als bij mijn eigen laptop. De Macbook en HP laptop kwamen vrijwel helemaal overeen met mijn eigen laptop, op de macbook was de scrolbar wat dunner dan op de windows laptops, maar dit maakte niet uit voor het design.
+
+Ik merkte vooral dat de oudere aparaten er moeite mee kregen. Ik begon met het testen op een Samsung Galaxy S7 (2016), hier werkte alles prima op. Ik kwam geen problemen tegen. Ook merkte ik geen verschil op de LG Nexus. Op de Ipad 1 begonnen er meerdere problemen op te treden verschillende onderdelen uit de css wouden niet laden en de hex colour die ik gebruikte in mijn nav kon hij niet vinden. Door buttons op mijn website kon je nog wel blijven navigeren. 
+
+Ik teste mijn website ook op de experimentele browser op de Kindle. Echter kreeg ik mijn website en de website van mede studenten niet aan de praat. 
+
+Ik heb mijn website getest op deze browsers:
+* Microsoft Edge
+* Chrome
+* Safari
+* Kiwi
+* Samsung Internet
+
+De verschillen in de browsers op de computer waren niet erg groot. De opmaak van de formulieren zagen er vrijwel hetzelfde uit, maar voor de browsers op mobiel was het anders. Samsung Internet had een custom select styling. De website werkte wel.
 
 ## ☑️ Definitions of done
 Deze opdracht is done als:
 
 [] Je hebt interactieve functionaliteit ontworpen en gemaakt met Node, Express en EJS en een REST API en client-side JS, CSS en HTML
 
-[] Jouw gebruikers kunnen iets achterlaten op jouw website (user generated content)
+[✔️] Jouw gebruikers kunnen iets achterlaten op jouw website (user generated content)
 
-[] Je website is online gepubliceerd
+[✔️] Je website is online gepubliceerd
 
-[] Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je proces bijgehouden in de Wiki
+[✔️] Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je proces bijgehouden in de Wiki
 
-[] Je hebt je werk getest in verschillende browsers en devices en de test gedocumenteerd in je wiki
+[✔️] Je hebt je werk getest in verschillende browsers en devices en de test gedocumenteerd in je wiki
 
 [] Je hebt comments in je Node-code waarmee de server-side code is uitgelegd
 
