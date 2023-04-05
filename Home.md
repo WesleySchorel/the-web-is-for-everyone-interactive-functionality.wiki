@@ -173,6 +173,31 @@ Hieronder vind je screenshots hoe mijn formulier eruit ziet met styling.
 ![image](https://user-images.githubusercontent.com/112857487/230127648-36904bca-1234-455b-b092-1915440e8748.png)
 
 
+Ik heb serverside JavaScript en CSS gebruikt om de User Experience te verbeteren. 
+Voegt een rode rand toe en geeft een tekst met feedback voor de gebruiker.
+```js
+ const url = document.getElementById("url");
+
+ url.addEventListener("input", (event) => {
+   if (url.validity.typeMismatch) {
+     url.setCustomValidity("Voeg een geldige link toe!");
+   } else {
+     url.setCustomValidity("");
+   }
+ });
+```
+
+```css
+
+input:invalid {
+  border: 2px solid red;
+}
+
+input:valid {
+  border: 3px solid black;
+}
+```
+
 ## 🚀 Integreren
 In de intergratie fase heb ik de Toolgankelijk Tool the-web-is-for-everyone-interactive-functionality (de website) voor Vervoerregio Amsterdam naar Github gepusht. Via cyclic.sh heb ik deze repo geselecteerd om zo mijn website via cyclic.sh online te zetten.
 
@@ -209,7 +234,7 @@ De verschillen in de browsers op de computer waren niet erg groot. De opmaak van
 ## ☑️ Definitions of done
 Deze opdracht is done als:
 
-[] Je hebt interactieve functionaliteit ontworpen en gemaakt met Node, Express en EJS en een REST API en client-side JS, CSS en HTML
+[✔️] Je hebt interactieve functionaliteit ontworpen en gemaakt met Node, Express en EJS en een REST API en client-side JS, CSS en HTML
 
 [✔️] Jouw gebruikers kunnen iets achterlaten op jouw website (user generated content)
 
