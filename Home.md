@@ -252,4 +252,4 @@ Deze opdracht is done als:
 
 [✔️] Je hebt comments in je Node-code waarmee de server-side code is uitgelegd
 
-[] Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Progressive Enhancement is en hoe je dit hebt toegepast
+[✔️] Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Progressive Enhancement is en hoe je dit hebt toegepast
