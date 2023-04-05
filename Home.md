@@ -85,6 +85,26 @@ Hieronder zie je een screenshot van hoe mijn website er nu uitziet zonder stylin
 
 ![image](https://user-images.githubusercontent.com/112857487/228498901-b99aa7ac-62e4-416c-aa8d-ca193a75ce23.png)
 
+Ik heb op mijn website met behulp van formulieren en NodeJS, het server-side afhandelen van het posten van data gemaakt. Hieronder zie je de code die hier voor zorgt.
+
+```js
+app.post('/projectboard', (request, response) => {
+  console.log(request.body)
+  postJson(`${url}/urls`, request.body).then((data) => {
+    let newURL = { ...request.body }
+
+    if (data.success) {
+      response.redirect('/?urlPosted=true')
+    } else {
+      const errorMessage = data.message
+      const newData = { error: errorMessage, values: newURL }
+
+      response.redirect('/projectboard')
+    }
+  })
+})
+```
+
 Daarna heb ik CSS toegevoegd voor feedback voor de gebruiker en om de huisstijl toe te passen. Ik heb hiervoor gekeken naar de schetsen en designs die ik had gemaakt en deze werkend gemaakt met CSS.
 
 ```css
