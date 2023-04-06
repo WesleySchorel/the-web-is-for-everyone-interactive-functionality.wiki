@@ -251,6 +251,10 @@ Ik heb de website ook getest met Lighthouse en handmatig getest en er kwam een 9
 ![image](https://user-images.githubusercontent.com/112857487/230177747-eda4c179-5e7c-4f39-baf7-e05ce26fddde.png)
 
 
+###Retrospect
+Ik heb de website tijdens de retrospect in week 3 van sprint 9 laten zien aan mijn studiegenoten en aan mijn opdrachtgever. Ik heb feedback ontvangen en ik ga deze feedback zetten in mijn issues zodat ik hier later mee verder kan. 
+![image](https://user-images.githubusercontent.com/112857487/230375280-2f4e57eb-b7cf-4c85-9875-262627467a88.png)
+
 ## ☑️ Definitions of done
 Deze opdracht is done als:
 
