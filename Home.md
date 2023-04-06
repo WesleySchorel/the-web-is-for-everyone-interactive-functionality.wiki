@@ -211,6 +211,7 @@ Ik liep hier wel tegen een probleem aan dat cyclic.sh maar 3 projecten ondersteu
 De link die cyclic genereerde was: [dull-red-frog-garb.cyclic.app/](https://dull-red-frog-garb.cyclic.app/)
 
 ## ✅ Testen
+### Oude aparaten
 Om er voor te zorgen dat de functionaliteit van mijn website voor iedereen toegankelijk is heb ik mijn website getest op verschillende browwsers en devices. 
 Ik heb mijn website getest op deze devices:
 * HP Laptop 16.1 Inch
@@ -240,10 +241,14 @@ Ik heb mijn website getest op deze browsers:
 
 De verschillen in de browsers op de computer waren niet erg groot. De opmaak van de formulieren zagen er vrijwel hetzelfde uit, maar voor de browsers op mobiel was het anders. Samsung Internet had een custom select styling. De website werkte wel.
 
+Ik heb uiteindelijk al mijn bevindingen gepresenteerd voor mijn squad.
+![MicrosoftTeams-image (10)](https://user-images.githubusercontent.com/112857487/230368187-cf276c65-2a2c-4aa0-8e75-961f96eae3bc.png)
+
+
+### Toegankelijkheids test
 Ik heb de website ook getest met Lighthouse en handmatig getest en er kwam een 95 score uit. Ik kan dus nog een paar dingen veranderen voor optimale toegankelijkheid. Ik zou de contrast nog moeten aanpassen hiervoor.
 ![image](https://user-images.githubusercontent.com/112857487/230177361-397f3a56-4130-4da6-a1ce-69abff81c939.png)
 ![image](https://user-images.githubusercontent.com/112857487/230177747-eda4c179-5e7c-4f39-baf7-e05ce26fddde.png)
-
 
 
 ## ☑️ Definitions of done
