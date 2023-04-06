@@ -54,6 +54,7 @@ Alle designs uit Figma:
 
 ![image](https://user-images.githubusercontent.com/112857487/230122945-f7cdba9a-6373-464b-ada9-739390bf72cf.png)
 
+### Design review Presentatie
 Ik heb mijn designs gepresenteerd om zo ontwerpkeuzes, eigen ideeën en producten begrijpelijk overbrengen aan belanghebbenden
 ![image](https://user-images.githubusercontent.com/112857487/230359207-9e1ad250-9e3c-445c-bfc0-5d0f30ca2704.png)
 
