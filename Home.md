@@ -60,7 +60,7 @@ Ik heb mijn designs gepresenteerd om zo ontwerpkeuzes, eigen ideeën en producte
 
 
 ## 🔧 Bouwen
-Om goed de Progressive Enchancement toe te passen heb ik besloten om opnieuw te beginnen met mijn code. Ik ben in de bouwfase begonnen met het maken van een lege html pagina met daarop een werkend formulier.
+Om goed de Progressive Enchancement toe te passen heb ik besloten om opnieuw te beginnen met mijn code. Ik ben in de bouwfase begonnen met het maken van een lege html pagina met daarop een werkend formulier.  Een knelpunt die ik tegen gekomen was, was dat het posten niet in 1 keer lukte, maar na wat hulp heb ik het werkend gekregen.
 
 ```js
       <form action="/projectboard" method="post">
