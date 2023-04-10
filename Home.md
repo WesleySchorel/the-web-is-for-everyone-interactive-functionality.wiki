@@ -38,7 +38,7 @@ Overzichts pagina om de gegevens op te halen die je in het formulier achterlaat.
 Op basis van de schets die ik op papier heb gemaakt ben ik het ontwerp van het vernieuwde design gaa maken in Figma.
 
 ### Figma designs
-Overzichts pagina gemaakt in Figma voor de achtergelaten data.
+Ik heb een design voor een overzichts pagina voor het achterlaten van data in Figma. Ik heb dit design aan Sasha en Tom laten zien en besproken hoe ik het voor mij zag. Sasha heeft hier uiteindelijk inspiratie uitgehaald en zo streven we met zijn alle naar een toegankelijk design.
 ![Projectboard](https://user-images.githubusercontent.com/112857487/226671535-a25bb7e3-6c18-447a-9e04-71c08556f280.png)
 
 Dialog voor het formulier waarin je de achtergelaten data kan opsturen naar de Rest API.
