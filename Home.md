@@ -37,6 +37,7 @@ Overzichts pagina om de gegevens op te halen die je in het formulier achterlaat.
 
 Op basis van de schets die ik op papier heb gemaakt ben ik het ontwerp van het vernieuwde design gaa maken in Figma.
 
+### Figma designs
 Overzichts pagina gemaakt in Figma voor de achtergelaten data.
 ![Projectboard](https://user-images.githubusercontent.com/112857487/226671535-a25bb7e3-6c18-447a-9e04-71c08556f280.png)
 
